@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  .prose p {
+    margin-bottom: 1rem;
+  }
+}
+
+body {
+  @apply bg-[#f8fafc];
+}
